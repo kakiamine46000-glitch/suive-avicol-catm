@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: catm-gps-server
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: API_KEY
+        generateValue: true   # Render ينشئ مفتاح عشوائي تلقائياً
+    plan: free
